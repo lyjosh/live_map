@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.pnpm-store/
+dist/
+.android/
+.ios/
+android/
+ios/
+.env
+.env.local
+*.log

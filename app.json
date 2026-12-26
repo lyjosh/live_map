@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Apex Drive",
+    "slug": "apex-drive",
+    "version": "0.1.0",
+    "icon": "./assets/apex-icon.png",
+    "scheme": "apexdrive",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true, "requireFullScreen": true, "bundleIdentifier": "app.apexdrive.dashboard" },
+    "android": { "package": "app.apexdrive.dashboard" },
+    "web": { "bundler": "metro", "name": "Apex Drive", "shortName": "Apex", "favicon": "./assets/apex-icon.png" },
+    "plugins": [
+      "@maplibre/maplibre-react-native",
+      "expo-sqlite",
+      "expo-screen-orientation",
+      ["expo-location", { "locationWhenInUsePermission": "Use your location for the map, nearby weather and GPS driving information." }]
+    ]
+  }
+}
